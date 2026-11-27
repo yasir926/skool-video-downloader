@@ -1,0 +1,79 @@
+# Skool Video Downloader: save Skool lessons as MP4 + free transcript
+
+How to download Skool videos you have access to, why the usual tricks fail, and how to fix the common problems. Maintained by the makers of **[Keep My Course](https://keepmycourse.online/)**, a free-to-try Chrome extension that saves Skool classroom lessons as MP4 and shows a free, searchable transcript.
+
+**Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/skool-video-downloader-tr/nnlmfkoececbehonipncpnemnmajinph) (also works in Edge, Brave and Opera) · **Website:** [keepmycourse.online](https://keepmycourse.online/) · **45-second video:** [youtu.be/wTaH_FDaDiM](https://youtu.be/wTaH_FDaDiM)
+
+> For personal offline study of lessons your own account can open. Course content belongs to its creator. Keep My Course is independent and not affiliated with Skool.
+
+---
+
+## How to download Skool videos (3 steps)
+
+1. Add the [Skool video downloader extension](https://chromewebstore.google.com/detail/skool-video-downloader-tr/nnlmfkoececbehonipncpnemnmajinph) to Chrome, Edge, Brave or Opera on a computer.
+2. Log in to Skool, open a classroom lesson you're a member of, and press play.
+3. Click the download arrow on the top-right corner of the video. A ring fills while it saves, and the MP4 lands in `Downloads/Skool Videos`, up to 1080p. Click it again while it runs to stop.
+
+Full walkthrough with screenshots: **[How to download Skool videos](https://keepmycourse.online/how-to-download-skool-videos/)**.
+
+## Why right-click "Save video" doesn't work
+
+Skool's classroom player (built on Mux) streams each lesson as HLS: hundreds of small segments delivered while you watch, plus a playlist that lists them. There is no single `.mp4` URL to save. Newer lessons use separate audio and video tracks (CMAF), so grabbing one segment gives you silent video or video-less audio. Lessons that embed Loom use Loom's own player.
+
+A Skool downloader has to:
+
+1. Read the lesson's playlist from inside the logged-in tab.
+2. Fetch every segment of the best rendition (up to 1080p).
+3. Join audio and video into one MP4 on your computer.
+
+## Common problems
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| `403 Forbidden` when opening the video URL in a new tab | Skool's video host only answers requests that come from a Skool lesson page | Download from inside the lesson tab (an extension does this), not from a copied URL |
+| Saved file has no sound, or sound but no picture | Audio and video are separate tracks on newer lessons | Use a tool that merges both tracks into one MP4 |
+| Download button missing on a lesson | The lesson embeds YouTube, Vimeo or Wistia instead of Skool's player | Those embeds aren't Skool videos; Keep My Course handles Skool's native player and Loom only |
+| No icons on the video | The player hasn't loaded the video yet | Press play, or refresh the lesson page |
+| Transcript is empty | The lesson video has no captions | Transcripts come from the video's own captions |
+| Works on desktop, not on phone | Skool's mobile app can't run browser extensions | Use Chrome, Edge, Brave or Opera on a computer |
+| Not sure a course will fit on your drive | Course size depends on length and quality | Estimate it with the **[Skool course backup calculator](https://keepmycourse.online/skool-course-backup-calculator/)** |
+
+## Skool transcript: search and export any lesson
+
+Keep My Course shows the lesson's captions as a transcript beside the video: search any word, click a line to jump there, browse automatic chapters, and export `.txt` or `.srt`. Paste the text into ChatGPT or NotebookLM to summarise a lesson. Free, with no limit. Details: **[Skool transcript guide](https://keepmycourse.online/skool-transcript/)**.
+
+## Saving a whole Skool course before you cancel
+
+Membership ending? Back up lesson by lesson, check every file plays, and keep the folder organised by module. Checklist: **[Save a Skool course before you cancel](https://keepmycourse.online/save-skool-course-before-cancelling/)**.
+
+## Choosing a Skool downloader
+
+There are about ten Skool downloaders. They differ on free limits, monthly vs one-time pricing, supported players and whether they ask you to sign in. An honest, dated comparison (including where we lose): **[Best Skool video downloaders](https://keepmycourse.online/best-skool-video-downloaders/)**.
+
+Safety checks for any Skool downloader extension (permissions, publisher, what it uploads): **[Free Skool video downloader and extension safety](https://keepmycourse.online/#chrome-extension)**. The rules question, answered plainly: **[Is it legal to download Skool videos?](https://keepmycourse.online/is-it-legal-to-download-skool-videos/)** En español: **[Cómo descargar videos de Skool](https://keepmycourse.online/es/descargar-videos-de-skool/)**.
+
+## FAQ
+
+**Can you download Skool videos?** Yes, if your account can play them. An extension saves lessons from classrooms you're a member of as MP4. It can't open lessons your account can't.
+
+**Is there a free Skool video downloader?** Keep My Course includes 5 free downloads with no sign-up, and the transcript is free forever.
+
+**Where do the files go?** `Downloads/Skool Videos`, as MP4 files that play in any video player.
+
+**Does it upload my videos anywhere?** No. Everything runs in your browser.
+
+**Can I download a whole course at once?** Not yet; whole-course download is coming soon.
+
+## Changelog
+
+- **1.0.3** (in review, Nov 2026): click the download icon again to stop a download; sturdier Loom downloads.
+- **1.0.2** (27 Nov 2026): first public release on the Chrome Web Store.
+
+## Links
+
+- Website: https://keepmycourse.online/
+- Chrome Web Store: https://chromewebstore.google.com/detail/skool-video-downloader-tr/nnlmfkoececbehonipncpnemnmajinph
+- Tutorial video: https://youtu.be/wTaH_FDaDiM
+- Support: support@keepmycourse.online
+
+Issues and pull requests that add troubleshooting cases are welcome.
