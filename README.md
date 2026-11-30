@@ -56,17 +56,19 @@ Safety checks for any Skool downloader extension (permissions, publisher, what i
 
 **Can you download Skool videos?** Yes, if your account can play them. An extension saves lessons from classrooms you're a member of as MP4. It can't open lessons your account can't.
 
-**Is there a free Skool video downloader?** Keep My Course includes 5 free downloads with no sign-up, and the transcript is free forever.
+**Is there a free Skool video downloader?** Keep My Course includes 5 free downloads with no sign-up, and the transcript is free forever. Launch deal: Lifetime Pro is 50% off, $29.99 instead of $59.99, one payment.
 
 **Where do the files go?** `Downloads/Skool Videos`, as MP4 files that play in any video player.
 
 **Does it upload my videos anywhere?** No. Everything runs in your browser.
 
-**Can I download a whole course at once?** Not yet; whole-course download is coming soon.
+**Can I download a whole course at once?** Yes, with Lifetime Pro + Course Bundle: one click saves a whole course, in order, in one folder.
 
 ## Changelog
 
-- **1.0.3** (in review, Nov 2026): click the download icon again to stop a download; sturdier Loom downloads.
+- **1.2.2** (29 Nov 2026): a course download carries on after a refresh, a crash or a lost connection; more Loom lessons save; sturdier file names.
+- **1.2.1** (29 Nov 2026): Course Bundle, download a whole course in one click. Lifetime Pro.
+- **1.0.3** (28 Nov 2026): click the download icon again to stop a download; sturdier Loom downloads.
 - **1.0.2** (27 Nov 2026): first public release on the Chrome Web Store.
 
 ## Links
