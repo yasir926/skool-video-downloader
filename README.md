@@ -32,7 +32,7 @@ A Skool downloader has to:
 |---|---|---|
 | `403 Forbidden` when opening the video URL in a new tab | Skool's video host only answers requests that come from a Skool lesson page | Download from inside the lesson tab (an extension does this), not from a copied URL |
 | Saved file has no sound, or sound but no picture | Audio and video are separate tracks on newer lessons | Use a tool that merges both tracks into one MP4 |
-| Download button missing on a lesson | The lesson embeds YouTube, Vimeo or Wistia instead of Skool's player | Those embeds aren't Skool videos; Keep My Course handles Skool's native player and Loom only |
+| Download button missing on a lesson | The lesson embeds YouTube, Vimeo or Wistia instead of Skool's player | Keep My Course saves Skool, Loom, Vimeo and Wistia lessons. YouTube lessons are saved as links by the Course Bundle |
 | No icons on the video | The player hasn't loaded the video yet | Press play, or refresh the lesson page |
 | Transcript is empty | The lesson video has no captions | Transcripts come from the video's own captions |
 | Works on desktop, not on phone | Skool's mobile app can't run browser extensions | Use Chrome, Edge, Brave or Opera on a computer |
@@ -66,6 +66,7 @@ Safety checks for any Skool downloader extension (permissions, publisher, what i
 
 ## Changelog
 
+- **1.3.0** (1 Dec 2026): saves Vimeo and Wistia lessons; YouTube lessons are saved as a page of links; Spanish interface.
 - **1.2.2** (29 Nov 2026): a course download carries on after a refresh, a crash or a lost connection; more Loom lessons save; sturdier file names.
 - **1.2.1** (29 Nov 2026): Course Bundle, download a whole course in one click. Lifetime Pro.
 - **1.0.3** (28 Nov 2026): click the download icon again to stop a download; sturdier Loom downloads.
