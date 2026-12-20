@@ -1,16 +1,26 @@
 # Skool Video Downloader: save Skool lessons as MP4 + free transcript
 
+![Keep My Course: Skool video downloader with a free searchable transcript](images/banner.png)
+
 How to download Skool videos you have access to, why the usual tricks fail, and how to fix the common problems. Maintained by the makers of **[Keep My Course](https://keepmycourse.online/)**, a free-to-try Chrome extension that saves Skool classroom lessons as MP4 and shows a free, searchable transcript.
 
-**Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/skool-video-downloader-tr/nnlmfkoececbehonipncpnemnmajinph) (also works in Edge, Brave and Opera) · **Website:** [keepmycourse.online](https://keepmycourse.online/) · **45-second video:** [youtu.be/wTaH_FDaDiM](https://youtu.be/wTaH_FDaDiM)
+**Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/skool-video-downloader-tr/nnlmfkoececbehonipncpnemnmajinph) (also works in Edge, Brave and Opera) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/skool-video-downloader-mp4/) · **Website:** [keepmycourse.online](https://keepmycourse.online/) · **45-second video:** [youtu.be/wTaH_FDaDiM](https://youtu.be/wTaH_FDaDiM)
 
 > For personal offline study of lessons your own account can open. Course content belongs to its creator. Keep My Course is independent and not affiliated with Skool.
 
 ---
 
+## What it does
+
+- **Saves Skool lessons as MP4**, up to 1080p: Skool's own player, plus Loom, Vimeo and Wistia videos embedded in a lesson. YouTube lessons are saved as links.
+- **Free searchable transcript** for every lesson, including embedded Loom, Vimeo and Wistia videos: search, chapters, click a line to jump, export `.txt` or `.srt`.
+- **Whole course in one click** (Course Bundle): every lesson in order, in one folder, plus all transcripts of a course in one click.
+- **5 free downloads** to try it, no sign-up. Runs inside your browser; your videos are never uploaded.
+- English and Spanish interface. Chrome, Edge, Brave, Opera and Firefox on a computer.
+
 ## How to download Skool videos (3 steps)
 
-1. Add the [Skool video downloader extension](https://chromewebstore.google.com/detail/skool-video-downloader-tr/nnlmfkoececbehonipncpnemnmajinph) to Chrome, Edge, Brave or Opera on a computer.
+1. Add the [Skool video downloader extension](https://chromewebstore.google.com/detail/skool-video-downloader-tr/nnlmfkoececbehonipncpnemnmajinph) to Chrome, Edge, Brave or Opera on a computer, or the [Firefox version](https://addons.mozilla.org/en-US/firefox/addon/skool-video-downloader-mp4/).
 2. Log in to Skool, open a classroom lesson you're a member of, and press play.
 3. Click the download arrow on the top-right corner of the video. A ring fills while it saves, and the MP4 lands in `Downloads/Skool Videos`, up to 1080p. Click it again while it runs to stop.
 
@@ -34,13 +44,15 @@ A Skool downloader has to:
 | Saved file has no sound, or sound but no picture | Audio and video are separate tracks on newer lessons | Use a tool that merges both tracks into one MP4 |
 | Download button missing on a lesson | The lesson embeds YouTube, Vimeo or Wistia instead of Skool's player | Keep My Course saves Skool, Loom, Vimeo and Wistia lessons. YouTube lessons are saved as links by the Course Bundle |
 | No icons on the video | The player hasn't loaded the video yet | Press play, or refresh the lesson page |
-| Transcript is empty | The lesson video has no captions | Transcripts come from the video's own captions |
-| Works on desktop, not on phone | Skool's mobile app can't run browser extensions | Use Chrome, Edge, Brave or Opera on a computer |
+| Transcript is empty | The lesson video has no captions | Transcripts come from the video's own captions; the extension tells you when a video has none |
+| Works on desktop, not on phone | Skool's mobile app can't run browser extensions | Use Chrome, Edge, Brave, Opera or Firefox on a computer |
 | Not sure a course will fit on your drive | Course size depends on length and quality | Estimate it with the **[Skool course backup calculator](https://keepmycourse.online/skool-course-backup-calculator/)** |
 
 ## Skool transcript: search and export any lesson
 
-Keep My Course shows the lesson's captions as a transcript beside the video: search any word, click a line to jump there, browse automatic chapters, and export `.txt` or `.srt`. Paste the text into ChatGPT or NotebookLM to summarise a lesson. Free, with no limit. Details: **[Skool transcript guide](https://keepmycourse.online/skool-transcript/)**.
+![Skool transcript beside the lesson: search, chapters, click a line to jump](images/transcript.png)
+
+Keep My Course shows the lesson's captions as a transcript beside the video: search any word, click a line to jump there, browse automatic chapters, and export `.txt` or `.srt`. It works for Skool's own player and for embedded Loom, Vimeo and Wistia videos. With the Course Bundle, one click saves the transcripts of a whole course. Paste the text into ChatGPT or NotebookLM to summarise a lesson. Free, with no limit. Details: **[Skool transcript guide](https://keepmycourse.online/skool-transcript/)**.
 
 ## Saving a whole Skool course before you cancel
 
@@ -56,7 +68,7 @@ Safety checks for any Skool downloader extension (permissions, publisher, what i
 
 **Can you download Skool videos?** Yes, if your account can play them. An extension saves lessons from classrooms you're a member of as MP4. It can't open lessons your account can't.
 
-**Is there a free Skool video downloader?** Keep My Course includes 5 free downloads with no sign-up, and the transcript is free forever. Launch deal: Lifetime Pro is 50% off, $29.99 instead of $59.99, one payment.
+**Is there a free Skool video downloader?** Keep My Course includes 5 free downloads with no sign-up, and the transcript is free forever. Launch deal: Lifetime Pro is 50% off, $29.99 instead of $59.99, one payment. Lifetime Pro + Course Bundle is $39.99.
 
 **Where do the files go?** `Downloads/Skool Videos`, as MP4 files that play in any video player.
 
@@ -66,6 +78,10 @@ Safety checks for any Skool downloader extension (permissions, publisher, what i
 
 ## Changelog
 
+- **1.3.4** (20 Dec 2026): if you remove the extension, a short optional survey asks why, so we can fix it.
+- **1.3.3** (16 Dec 2026): $10 upgrade from Lifetime Pro to the Course Bundle; the extension says when a video has no captions.
+- **1.3.2** (15 Dec 2026): all transcripts of a course in one click (Course Bundle); transcripts for embedded Loom, Vimeo and Wistia lessons; choose your plan inside the extension; 15 fixes, including Skool tabs that were open before installing and downloads interrupted by a sleeping laptop.
+- **1.3.1** (Dec 2026): sturdier Vimeo and Loom saving.
 - **1.3.0** (1 Dec 2026): saves Vimeo and Wistia lessons; YouTube lessons are saved as a page of links; Spanish interface.
 - **1.2.2** (29 Nov 2026): a course download carries on after a refresh, a crash or a lost connection; more Loom lessons save; sturdier file names.
 - **1.2.1** (29 Nov 2026): Course Bundle, download a whole course in one click. Lifetime Pro.
@@ -79,4 +95,4 @@ Safety checks for any Skool downloader extension (permissions, publisher, what i
 - Tutorial video: https://youtu.be/wTaH_FDaDiM
 - Support: support@keepmycourse.online
 
-Issues and pull requests that add troubleshooting cases are welcome.
+Issues and pull requests that add troubleshooting cases are welcome. If this page helped you, a ⭐ helps other Skool members find it.
